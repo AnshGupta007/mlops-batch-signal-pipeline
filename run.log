@@ -1,0 +1,14 @@
+2023-10-01 12:00:00,000 - INFO - Job started
+2023-10-01 12:00:00,005 - INFO - Config loaded and validated
+2023-10-01 12:00:00,045 - INFO - Dataset loaded successfully. Rows: 10000
+2023-10-01 12:00:00,048 - INFO - Computing rolling mean
+2023-10-01 12:00:00,052 - INFO - Generating signals
+2023-10-01 12:00:00,056 - INFO - Metrics summary - rows_processed: 10000, signal_rate: 0.4990, latency_ms: 127
+2023-10-01 12:00:00,057 - INFO - Job completed successfully
+2026-02-26 23:12:50,966 - INFO - Job started
+2026-02-26 23:12:50,974 - INFO - Config loaded and validated
+2026-02-26 23:12:51,095 - INFO - Dataset loaded successfully. Rows: 10000
+2026-02-26 23:12:51,096 - INFO - Computing rolling mean
+2026-02-26 23:12:51,100 - INFO - Generating signals
+2026-02-26 23:12:51,108 - INFO - Metrics summary - rows_processed: 10000, signal_rate: 0.4980, latency_ms: 178
+2026-02-26 23:12:51,112 - INFO - Job completed successfully
